@@ -16,25 +16,25 @@ Four practical computer vision tasks built with Ultralytics YOLO, OpenCV and Rob
 ## Subtask 1: Fire and smoke detection
 - Dataset: Roboflow `gfo-fc1de/fire-and-smoke-detector-yykya`, version 14 (YOLO format)
 - Model: YOLO11n, 50 epochs, image size 640
-- Test results (best.pt): precision __, recall __, mAP@50 __, mAP@50-95 __
+- Test results (best.pt): precision 0.66, recall 0.57, mAP@50 0.61 mAP@50-95 0.29
 - Output: predictions on 4 test videos (fire, smoke, night wildfire, and a sunrise video used as a false-alarm test), plus `best` and `last` weights (zipped)
 
 ## Subtask 2: Object counting in video
 - Model: pretrained YOLO11n with the Ultralytics `ObjectCounter`
 - Classes: person, bicycle, car, motorcycle, bus, truck
 - Counting line: `[[142, 449], [1057, 439]]` (drawn with the Roboflow Workflows line tool, the replacement of PolygonZone)
-- Final count: IN __, OUT __
+- Final count: IN , OUT 88
 - Output: processed video with tracks and counts
 
 ## Subtask 3: VisionEye object mapping
 - Model: pretrained YOLO11n with the Ultralytics `VisionEye` solution
-- Selected classes: __
+- Selected classes: person
 - Output: processed video with objects mapped to the vision point
 
 ## Subtask 4: Custom detection on Neural Ocean
 - Dataset: Roboflow `neural-ocean/neural_ocean`, version 3 (YOLO format)
 - Training: YOLO11n, 60 epochs, image size 832, SGD, lr0 0.001, patience 10
-- Test results (best.pt): precision __, recall __, mAP@50 __, mAP@50-95 __
+- Test results (best.pt): precision 0.77, recall 0.76, mAP@50 0.79, mAP@50-95 0.48
 - Output: trained weights and predictions on new test images
 
 ## Tools
