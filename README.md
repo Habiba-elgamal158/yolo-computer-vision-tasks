@@ -23,7 +23,7 @@ Four practical computer vision tasks built with Ultralytics YOLO, OpenCV and Rob
 - Model: pretrained YOLO11n with the Ultralytics `ObjectCounter`
 - Classes: person, bicycle, car, motorcycle, bus, truck
 - Counting line: `[[142, 449], [1057, 439]]` (drawn with the Roboflow Workflows line tool, the replacement of PolygonZone)
-- Final count: IN , OUT 88
+- Final count: IN 19, OUT 124
 - Output: processed video with tracks and counts
 
 ## Subtask 3: VisionEye object mapping
